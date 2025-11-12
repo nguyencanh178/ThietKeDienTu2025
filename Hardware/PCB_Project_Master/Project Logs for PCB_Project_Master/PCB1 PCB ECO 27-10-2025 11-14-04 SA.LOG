@@ -1,0 +1,458 @@
+Removed Pin From Net: NetName=GND Pin=BOOT1-2
+Removed Pin From Net: NetName=3V3 Pin=C1-1
+Removed Pin From Net: NetName=GND Pin=C1-2
+Removed Pin From Net: NetName=GND Pin=C7-1
+Removed Pin From Net: NetName=3V3 Pin=C7-2
+Removed Pin From Net: NetName=GND Pin=C8-1
+Removed Pin From Net: NetName=GND Pin=C9-1
+Removed Pin From Net: NetName=GND Pin=C10-1
+Removed Pin From Net: NetName=5V Pin=C10-2
+Removed Pin From Net: NetName=GND Pin=C11-1
+Removed Pin From Net: NetName=3V3 Pin=C11-2
+Removed Pin From Net: NetName=GND Pin=ESP1-1
+Removed Pin From Net: NetName=3V3 Pin=ESP1-2
+Removed Pin From Net: NetName=IO32 Pin=ESP1-8
+Removed Pin From Net: NetName=IO33 Pin=ESP1-9
+Removed Pin From Net: NetName=IO25 Pin=ESP1-10
+Removed Pin From Net: NetName=DIO0 Pin=ESP1-11
+Removed Pin From Net: NetName=IO27 Pin=ESP1-12
+Removed Pin From Net: NetName=RST Pin=ESP1-13
+Removed Pin From Net: NetName=GND Pin=ESP1-15
+Removed Pin From Net: NetName=IO4 Pin=ESP1-26
+Removed Pin From Net: NetName=NSS Pin=ESP1-29
+Removed Pin From Net: NetName=SCK Pin=ESP1-30
+Removed Pin From Net: NetName=MISO Pin=ESP1-31
+Removed Pin From Net: NetName=SDA Pin=ESP1-33
+Removed Pin From Net: NetName=SCL Pin=ESP1-36
+Removed Pin From Net: NetName=MOSI Pin=ESP1-37
+Removed Pin From Net: NetName=GND Pin=ESP1-38
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=GND Pin=ESP1-39
+Removed Pin From Net: NetName=5V Pin=LED1-1
+Removed Pin From Net: NetName=5V Pin=LED2-1
+Removed Pin From Net: NetName=5V Pin=LED3-1
+Removed Pin From Net: NetName=5V Pin=LED4-1
+Removed Pin From Net: NetName=GND Pin=Q1-2
+Removed Pin From Net: NetName=NetD1_1 Pin=Q1-3
+Removed Pin From Net: NetName=GND Pin=Q2-2
+Removed Pin From Net: NetName=NetD2_1 Pin=Q2-3
+Removed Pin From Net: NetName=GND Pin=Q3-2
+Removed Pin From Net: NetName=NetD3_1 Pin=Q3-3
+Removed Pin From Net: NetName=GND Pin=Q4-2
+Removed Pin From Net: NetName=NetD4_1 Pin=Q4-3
+Removed Pin From Net: NetName=3V3 Pin=R1-1
+Removed Pin From Net: NetName=3V3 Pin=R2-1
+Removed Pin From Net: NetName=NetL2_2 Pin=R3-1
+Removed Pin From Net: NetName=GND Pin=R3-2
+Removed Pin From Net: NetName=NetD1_1 Pin=R4-1
+Removed Pin From Net: NetName=NetD2_1 Pin=R5-1
+Removed Pin From Net: NetName=IO32 Pin=R6-2
+Removed Pin From Net: NetName=IO33 Pin=R7-2
+Removed Pin From Net: NetName=GND Pin=R8-2
+Removed Pin From Net: NetName=GND Pin=R9-2
+Removed Pin From Net: NetName=NetD3_1 Pin=R10-1
+Removed Pin From Net: NetName=NetD4_1 Pin=R11-1
+Removed Pin From Net: NetName=IO4 Pin=R12-2
+Removed Pin From Net: NetName=IO25 Pin=R13-2
+Removed Pin From Net: NetName=GND Pin=R14-2
+Removed Pin From Net: NetName=GND Pin=R15-2
+Removed Pin From Net: NetName=GND Pin=RESET1-2
+Removed Pin From Net: NetName=GND Pin=U1-1
+Removed Pin From Net: NetName=3V3 Pin=U1-2
+Removed Pin From Net: NetName=3V3 Pin=U1-2
+Removed Pin From Net: NetName=5V Pin=U1-3
+Removed Pin From Net: NetName=GND Pin=UART1-3
+Removed Member From Class: ClassName=Sheet1 Member=BOOT1
+Removed Member From Class: ClassName=Sheet1 Member=C7
+Removed Member From Class: ClassName=Sheet1 Member=C8
+Removed Member From Class: ClassName=Sheet1 Member=C9
+Removed Member From Class: ClassName=Sheet1 Member=C10
+Removed Member From Class: ClassName=Sheet1 Member=C11
+Removed Member From Class: ClassName=Sheet1 Member=C12
+Removed Member From Class: ClassName=Sheet1 Member=ESP1
+Removed Member From Class: ClassName=Sheet1 Member=LED1
+Removed Member From Class: ClassName=Sheet1 Member=LED2
+Removed Member From Class: ClassName=Sheet1 Member=LED3
+Removed Member From Class: ClassName=Sheet1 Member=LED4
+Removed Member From Class: ClassName=Sheet1 Member=R9
+Removed Member From Class: ClassName=Sheet1 Member=R10
+Removed Member From Class: ClassName=Sheet1 Member=R11
+Removed Member From Class: ClassName=Sheet1 Member=R12
+Removed Member From Class: ClassName=Sheet1 Member=R13
+Removed Member From Class: ClassName=Sheet1 Member=R14
+Removed Member From Class: ClassName=Sheet1 Member=R15
+Removed Member From Class: ClassName=Sheet1 Member=RESET1
+Removed Member From Class: ClassName=Sheet1 Member=U2
+Removed Member From Class: ClassName=Sheet1 Member=UART1
+Change Component Footprint: Designator=D1 Old Footprint=DIODE SOD-123 New Footprint=DIODE 0.5A
+Change Component Footprint: Designator=D2 Old Footprint=DIODE SOD-123 New Footprint=DIODE 0.5A
+Change Component Footprint: Designator=D3 Old Footprint=DIODE SOD-123 New Footprint=DIODE 0.5A
+Change Component Footprint: Designator=D4 Old Footprint=DIODE SOD-123 New Footprint=DIODE 0.5A
+Change Component Footprint: Designator=L2 Old Footprint=LED-0805-Orange New Footprint=LED-3MM-RED
+Change Component Footprint: Designator=Q1 Old Footprint=SOT23 New Footprint=TO92
+Change Component Footprint: Designator=Q2 Old Footprint=SOT23 New Footprint=TO92
+Change Component Footprint: Designator=Q3 Old Footprint=SOT23 New Footprint=TO92
+Change Component Footprint: Designator=Q4 Old Footprint=SOT23 New Footprint=TO92
+Change Component Footprint: Designator=R1 Old Footprint=tro smd 0603 New Footprint=tro vach 1/4w
+Change Component Footprint: Designator=R2 Old Footprint=tro smd 0603 New Footprint=tro vach 1/4w
+Change Component Footprint: Designator=R3 Old Footprint=tro smd 0603 New Footprint=tro vach 1/4w
+Change Component Footprint: Designator=R4 Old Footprint=tro smd 0603 New Footprint=tro vach 1/4w
+Change Component Footprint: Designator=R5 Old Footprint=tro smd 0603 New Footprint=tro vach 1/4w
+Change Component Footprint: Designator=R6 Old Footprint=tro smd 0603 New Footprint=tro vach 1/4w
+Change Component Footprint: Designator=R7 Old Footprint=tro smd 0603 New Footprint=tro vach 1/4w
+Change Component Footprint: Designator=R8 Old Footprint=tro smd 0603 New Footprint=tro vach 1/4w
+Change Component Comment : Designator=R3 Old Comment=1k New Comment=330R
+Change Component Comment : Designator=R4 Old Comment=1k New Comment=330R
+Change Component Comment : Designator=R7 Old Comment=1k New Comment=330R
+Change Component Comment : Designator=R1 Old Comment=10k New Comment=1k
+Change Component Comment : Designator=R2 Old Comment=10k New Comment=1k
+Change Component Comment : Designator=R8 Old Comment=10k New Comment=330R
+Change Component Comment : Designator=Q1 Old Comment=HF New Comment=C1815
+Change Component Comment : Designator=Q2 Old Comment=HF New Comment=C1815
+Change Component Comment : Designator=Q3 Old Comment=HF New Comment=C1815
+Change Component Comment : Designator=Q4 Old Comment=HF New Comment=C1815
+Change Component Comment : Designator=L2 Old Comment=LED 0805 New Comment=LED 3mm
+Change Component Comment : Designator=D1 Old Comment=S4 New Comment=100v
+Change Component Comment : Designator=D2 Old Comment=S4 New Comment=100v
+Change Component Comment : Designator=D3 Old Comment=S4 New Comment=100v
+Change Component Comment : Designator=D4 Old Comment=S4 New Comment=100v
+Change Component Designator: OldDesignator=C2 NewDesignator=C1
+Change Component Designator: OldDesignator=C3 NewDesignator=C2
+Change Component Designator: OldDesignator=C4 NewDesignator=C3
+Change Component Designator: OldDesignator=C5 NewDesignator=C4
+Change Component Designator: OldDesignator=C6 NewDesignator=C5
+Change Component Designator: OldDesignator=C12 NewDesignator=C6
+Change Component Designator: OldDesignator=KF1 NewDesignator=KF5
+Change Component Designator: OldDesignator=KF2 NewDesignator=KF6
+Change Component Designator: OldDesignator=KF3 NewDesignator=KF1
+Change Component Designator: OldDesignator=KF4 NewDesignator=KF2
+Change Component Designator: OldDesignator=KF5 NewDesignator=KF3
+Change Component Designator: OldDesignator=KF6 NewDesignator=KF4
+Change Component Designator: OldDesignator=U2 NewDesignator=U1
+Change component parameters: Designator = "IC1"; Footprint = "QTO-220"; UniqueID = "\GRXADTCB"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "LM7808"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "LM7805"; VariantName = "[No Variations]"
+Change component parameters: Designator = "Q1"; Footprint = "TO92"; UniqueID = "\WNLFQTEL"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "C9012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "C9014"; VariantName = "[No Variations]"
+Change component parameters: Designator = "Q2"; Footprint = "TO92"; UniqueID = "\FQANAVKJ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "C9012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "C9014"; VariantName = "[No Variations]"
+Change component parameters: Designator = "Q3"; Footprint = "TO92"; UniqueID = "\CBUJHQEO"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "C9012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "C9014"; VariantName = "[No Variations]"
+Change component parameters: Designator = "Q4"; Footprint = "TO92"; UniqueID = "\KPPOJULU"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "C9012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "C9014"; VariantName = "[No Variations]"
+Change component parameters: Designator = "RL1"; Footprint = "RL_SPDT_10A"; UniqueID = "\TWLAIYJH"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "Relay SPDT, 10A, 24V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "Relay SPDT, 10A, 12V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "RL2"; Footprint = "RL_SPDT_10A"; UniqueID = "\THSFSDFY"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "Relay SPDT, 10A, 24V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "Relay SPDT, 10A, 12V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "RL3"; Footprint = "RL_SPDT_10A"; UniqueID = "\BVMWPGDB"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "Relay SPDT, 10A, 24V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "Relay SPDT, 10A, 12V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "RL4"; Footprint = "RL_SPDT_10A"; UniqueID = "\IOIHMNCO"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = ""; Value = "Relay SPDT, 10A, 24V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "Relay SPDT, 10A, 12V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C1"; Footprint = "tu nhom 6.3 (d)"; UniqueID = "\PROQNPAB"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH002222"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Nhôm 100uF 25V 6x7MM"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C2"; Footprint = "tu nhom 6.3 (d)"; UniqueID = "\BJYFLVWZ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH002222"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Nhôm 100uF 25V 6x7MM"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C3"; Footprint = "tu nhom 6.3 (d)"; UniqueID = "\BPSWTQRW"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH002222"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Nhôm 100uF 25V 6x7MM"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C6"; Footprint = "tu 0805"; UniqueID = "\RKJWCSHF"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH007365"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? 0805 221-220P 50V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "KF5"; Footprint = "Con 2 KF301 5.08"; UniqueID = "\HRWALYAX"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Change component parameters: Designator = "KF6"; Footprint = "Con 2 KF301 5.08"; UniqueID = "\DYQYUVTS"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Change component parameters: Designator = "KF1"; Footprint = "Con 2 KF301 5.08"; UniqueID = "\AJVTFYUJ"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Change component parameters: Designator = "KF2"; Footprint = "Con 2 KF301 5.08"; UniqueID = "\VGANPJSW"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Change component parameters: Designator = "KF3"; Footprint = "Con 2 KF301 5.08"; UniqueID = "\JLRMNPDL"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Change component parameters: Designator = "KF4"; Footprint = "Con 2 KF301 5.08"; UniqueID = "\NMEJLMUY"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Change component parameters: Designator = "L2"; Footprint = "LED-3MM-RED"; UniqueID = "\UNHFNJLW"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH003892"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Led 3MM Ph? Ð? (10c)"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R1"; Footprint = "tro vach 1/4w"; UniqueID = "\NNEOANXF"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R2"; Footprint = "tro vach 1/4w"; UniqueID = "\CDNSQYVP"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R3"; Footprint = "tro vach 1/4w"; UniqueID = "\MXQRDRYF"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH006348"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 1% 330R"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R4"; Footprint = "tro vach 1/4w"; UniqueID = "\BCYONNVK"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH006348"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 1% 330R"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R5"; Footprint = "tro vach 1/4w"; UniqueID = "\IBIYIVDR"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6"; Footprint = "tro vach 1/4w"; UniqueID = "\VGHNISXY"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R7"; Footprint = "tro vach 1/4w"; UniqueID = "\BBHUAHMC"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH006348"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 1% 330R"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R8"; Footprint = "tro vach 1/4w"; UniqueID = "\TMRMYOHV"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH006348"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 1% 330R"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D1"; Footprint = "DIODE 0.5A"; UniqueID = "\BRGLAMWV"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH001065"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Diode 1N4148 DO35 450mA 100V ( 1N4148 DIP)"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D2"; Footprint = "DIODE 0.5A"; UniqueID = "\NQFSEPYF"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH001065"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Diode 1N4148 DO35 450mA 100V ( 1N4148 DIP)"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D3"; Footprint = "DIODE 0.5A"; UniqueID = "\AWKLSWDK"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH001065"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Diode 1N4148 DO35 450mA 100V ( 1N4148 DIP)"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D4"; Footprint = "DIODE 0.5A"; UniqueID = "\ARJXWARX"
+Change component parameters. Clean all parameters for all variants
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH001065"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Diode 1N4148 DO35 450mA 100V ( 1N4148 DIP)"; VariantName = "[No Variations]"
+Added Component: Designator=*1(ESP32 MICRO)
+Add component. Clean all parameters for all variants
+Added Component: Designator=L3(LED-3MM-RED)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH003892"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Led 3MM Ph? Ð? (10c)"; VariantName = "[No Variations]"
+Added Component: Designator=L4(LED-3MM-RED)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH003892"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Led 3MM Ph? Ð? (10c)"; VariantName = "[No Variations]"
+Added Component: Designator=L5(LED-3MM-RED)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH003892"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Led 3MM Ph? Ð? (10c)"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=3V3 Pin=*1-1
+Added Pin To Net: NetName=GND Pin=*1-2
+Added Pin To Net: NetName=IO4 Pin=*1-5
+Added Pin To Net: NetName=NSS Pin=*1-8
+Added Pin To Net: NetName=SCK Pin=*1-9
+Added Pin To Net: NetName=MISO Pin=*1-10
+Added Pin To Net: NetName=SDA Pin=*1-11
+Added Pin To Net: NetName=SCL Pin=*1-14
+Added Pin To Net: NetName=MOSI Pin=*1-15
+Added Pin To Net: NetName=IO32 Pin=*1-21
+Added Pin To Net: NetName=IO33 Pin=*1-22
+Added Pin To Net: NetName=IO25 Pin=*1-23
+Added Pin To Net: NetName=DIO0 Pin=*1-24
+Added Pin To Net: NetName=IO27 Pin=*1-25
+Added Pin To Net: NetName=RST Pin=*1-26
+Added Pin To Net: NetName=GND Pin=*1-29
+Added Pin To Net: NetName=5V Pin=*1-30
+Added Pin To Net: NetName=5V Pin=L3-1
+Added Pin To Net: NetName=5V Pin=L4-1
+Added Pin To Net: NetName=5V Pin=L5-1
+Added Pin To Net: NetName=GND Pin=Q1-1
+Added Pin To Net: NetName=NetD1_1 Pin=Q1-2
+Added Pin To Net: NetName=GND Pin=Q2-1
+Added Pin To Net: NetName=NetD2_1 Pin=Q2-2
+Added Pin To Net: NetName=GND Pin=Q3-1
+Added Pin To Net: NetName=NetD3_1 Pin=Q3-2
+Added Pin To Net: NetName=GND Pin=Q4-1
+Added Pin To Net: NetName=NetD4_1 Pin=Q4-2
+Added Pin To Net: NetName=NetD1_1 Pin=R1-1
+Added Pin To Net: NetName=NetL2_2 Pin=R1-2
+Added Pin To Net: NetName=NetD2_1 Pin=R2-1
+Added Pin To Net: NetName=IO32 Pin=R3-1
+Added Pin To Net: NetName=IO33 Pin=R4-1
+Added Pin To Net: NetName=NetD3_1 Pin=R5-1
+Added Pin To Net: NetName=NetD4_1 Pin=R6-1
+Added Pin To Net: NetName=IO4 Pin=R7-1
+Added Pin To Net: NetName=IO25 Pin=R8-1
+Added Pin To Net: NetName=NetL3_2 Pin=L3-2
+Added Pin To Net: NetName=NetL3_2 Pin=R2-2
+Added Net: Name=NetL3_2
+Added Pin To Net: NetName=NetL4_2 Pin=L4-2
+Added Pin To Net: NetName=NetL4_2 Pin=R5-2
+Added Net: Name=NetL4_2
+Added Pin To Net: NetName=NetL5_2 Pin=L5-2
+Added Pin To Net: NetName=NetL5_2 Pin=R6-2
+Added Net: Name=NetL5_2
+Added Pin To Net: NetName=NetQ1_3 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_3 Pin=R3-2
+Added Net: Name=NetQ1_3
+Added Pin To Net: NetName=NetQ2_3 Pin=Q2-3
+Added Pin To Net: NetName=NetQ2_3 Pin=R4-2
+Added Net: Name=NetQ2_3
+Added Pin To Net: NetName=NetQ3_3 Pin=Q3-3
+Added Pin To Net: NetName=NetQ3_3 Pin=R7-2
+Added Net: Name=NetQ3_3
+Added Pin To Net: NetName=NetQ4_3 Pin=Q4-3
+Added Pin To Net: NetName=NetQ4_3 Pin=R8-2
+Added Net: Name=NetQ4_3
+Added Member To Class: ClassName=Sheet1 Member=Component *1 ESP2 micro
+Added Member To Class: ClassName=Sheet1 Member=Component L3 LED 3mm
+Added Member To Class: ClassName=Sheet1 Member=Component L4 LED 3mm
+Added Member To Class: ClassName=Sheet1 Member=Component L5 LED 3mm

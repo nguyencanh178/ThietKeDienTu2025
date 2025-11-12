@@ -1,0 +1,6 @@
+Added Component: Designator=U1(LM1117-SOP)
+Added Pin To Net: NetName=GND Pin=U1-1
+Added Pin To Net: NetName=3V3 Pin=U1-2
+Added Pin To Net: NetName=3V3 Pin=U1-2
+Added Pin To Net: NetName=5V Pin=U1-3
+Added Member To Class: ClassName=Sheet1 Member=Component U1 AMS1117

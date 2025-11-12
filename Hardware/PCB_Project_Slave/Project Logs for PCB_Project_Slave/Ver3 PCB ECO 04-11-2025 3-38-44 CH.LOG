@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=GND_1 Pin=C1-2
+Removed Pin From Net: NetName=GND_1 Pin=IC1-2
+Removed Pin From Net: NetName=GND_1 Pin=JDC1-2
+Removed Pin From Net: NetName=GND_1 Pin=JDC1-3
+Added Component: Designator=VIT3(VIT)
+Added Component: Designator=VIT4(VIT)
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=IC1-2
+Added Pin To Net: NetName=GND Pin=JDC1-2
+Added Pin To Net: NetName=GND Pin=JDC1-3
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(110, 255, 110)
+Added Member To Class: ClassName=sch Member=Component C8 104
+Added Member To Class: ClassName=sch Member=Component R1 12k
+Added Member To Class: ClassName=sch Member=Component R2 1k
+Added Member To Class: ClassName=sch Member=Component R4 330R
+Added Member To Class: ClassName=sch Member=Component R5 330R
+Added Member To Class: ClassName=sch Member=Component VIT3 1
+Added Member To Class: ClassName=sch Member=Component VIT4 1

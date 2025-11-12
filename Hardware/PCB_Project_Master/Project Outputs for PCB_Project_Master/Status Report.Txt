@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [PCB_Project_Master.PrjPcb]
+   Generated File[PCB1-RoundHoles.TXT]
+   Generated File[PCB1-SquareHoles.TXT]
+   Generated File[PCB1.LDP]
+   Generated File[PCB1.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 12:46:20 SA On 31/10/2025

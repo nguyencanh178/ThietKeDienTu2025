@@ -1,0 +1,14 @@
+Change Component Designator: OldDesignator=IN NewDesignator=KF5
+Added Component: Designator=KF7(Con 2 KF301 5.08)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=KF7-2
+Added Pin To Net: NetName=IO35 Pin=*1-20
+Added Pin To Net: NetName=IO35 Pin=KF7-1
+Added Net: Name=IO35
+Added Member To Class: ClassName=Sheet1 Member=Component KF7 CON 2 KF301

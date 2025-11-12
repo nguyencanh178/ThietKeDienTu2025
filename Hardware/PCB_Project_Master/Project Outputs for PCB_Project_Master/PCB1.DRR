@@ -1,0 +1,30 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB1.PcbDoc   31/10/2025  12:46:20 SA
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : PCB1-RoundHoles.TXT
+ASCII SquareHoles File : PCB1-SquareHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      24mil (0.599mm)                                           Round             24        PTH        0.00inch (0.00mm)
+T2      28mil (0.701mm)                                           Round             10        PTH        0.00inch (0.00mm)
+T3      30mil (0.762mm)                                           Round             16        PTH        0.00inch (0.00mm)
+T4      32mil (0.8mm)                                             Round             30        PTH        0.00inch (0.00mm)
+T5      32mil (0.813mm)                                           Round             20        PTH        0.00inch (0.00mm)
+T6      35mil (0.899mm)                                           Round             8         PTH        0.00inch (0.00mm)
+T7      35mil (0.899mm)                                           Square            1         PTH        0.00inch (0.00mm)
+T8      39mil (0.991mm)                                           Round             3         PTH        0.00inch (0.00mm)
+T9      39mil (1.001mm)                                           Round             4         PTH        0.00inch (0.00mm)
+T10     40mil (1.016mm)                                           Round             8         PTH        0.00inch (0.00mm)
+T11     45mil (1.143mm)                                           Round             20        PTH        0.00inch (0.00mm)
+T12     50mil (1.27mm)                                            Round             14        PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              158
+
+Two holes at same point : 1
+-----------------------
+2630,3360
+
+Total Processing Time (hh:mm:ss) : 00:00:00

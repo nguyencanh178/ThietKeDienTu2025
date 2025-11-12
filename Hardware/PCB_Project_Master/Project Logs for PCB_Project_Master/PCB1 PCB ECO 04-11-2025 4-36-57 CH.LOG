@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=3V3 Pin=C10-1
+Removed Pin From Net: NetName=GND Pin=C10-2
+Removed Member From Class: ClassName=Sheet1 Member=C12
+Change Component Designator: OldDesignator=C11 NewDesignator=C10
+Change Component Designator: OldDesignator=C12 NewDesignator=C11
+Change Component Designator: OldDesignator=JP? NewDesignator=JP1
+Change Net Name : Old Net Name=NetC11_1 New Net Name=NetC10_1
+Change Net Name : Old Net Name=NetC12_1 New Net Name=NetC11_1

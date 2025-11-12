@@ -1,0 +1,45 @@
+Added Component: Designator=KF1(Con 2 KF301 5.08)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=KF2(Con 2 KF301 5.08)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=LCD1(LCD1602 with Jump)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "CHIP"; Value = "HD44780"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "67HZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NCC"; Value = "NSHOP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "Màn hình LCD 1602 Xanh Lá"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Den Pin=KF1-1
+Added Pin To Net: NetName=GND Pin=KF1-2
+Added Pin To Net: NetName=Coi Pin=KF2-1
+Added Pin To Net: NetName=GND Pin=KF2-2
+Added Pin To Net: NetName=GND Pin=LCD1-1
+Added Pin To Net: NetName=3V3 Pin=LCD1-2
+Added Pin To Net: NetName=Vo Pin=LCD1-3
+Added Pin To Net: NetName=RS Pin=LCD1-4
+Added Pin To Net: NetName=RW Pin=LCD1-5
+Added Pin To Net: NetName=EN Pin=LCD1-6
+Added Pin To Net: NetName=D0 Pin=LCD1-7
+Added Pin To Net: NetName=D1 Pin=LCD1-8
+Added Pin To Net: NetName=D2 Pin=LCD1-9
+Added Pin To Net: NetName=D3 Pin=LCD1-10
+Added Pin To Net: NetName=D4 Pin=LCD1-11
+Added Pin To Net: NetName=D5 Pin=LCD1-12
+Added Pin To Net: NetName=D6 Pin=LCD1-13
+Added Pin To Net: NetName=D7 Pin=LCD1-14
+Added Pin To Net: NetName=5V Pin=LCD1-15
+Added Pin To Net: NetName=GND Pin=LCD1-16
+Added Member To Class: ClassName=sch Member=Component KF1 CON 2 KF301
+Added Member To Class: ClassName=sch Member=Component KF2 CON 2 KF301
+Added Member To Class: ClassName=sch Member=Component LCD1 LCD1602 XL
